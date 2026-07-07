@@ -1,4 +1,4 @@
-ite Institucional - Órbita Consultoria Júnior (2016)
+Site Institucional - Órbita Consultoria Júnior (2016)
 📋 Descrição
 
 Projeto de website institucional desenvolvido para a Órbita Consultoria Júnior, empresa júnior da Universidade Federal de Viçosa (UFV). O site tem como objetivo apresentar a empresa, seus serviços, equipe e formas de contato de maneira moderna e responsiva.
@@ -28,9 +28,6 @@ orbita-2016/
 ▶️ Como Executar
 Faça o download ou clone o repositório.
 Abra o arquivo index.html em qualquer navegador.
-📷 Capturas de Tela
-
-Adicione aqui imagens do site em funcionamento.
 
 👨‍💻 Desenvolvedor
 
